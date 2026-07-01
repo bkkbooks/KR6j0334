@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0334/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛頂勝初瑜伽經中略出大樂金剛薩埵念誦儀
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1120A.xml
+    old_id: T20n1120A
+hash: sha256:1494fc066e3c67726b370181be17d24eb90fa83d3f78b083c06dc726c60a2af3

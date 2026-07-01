@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR6j0334/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0334/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛頂勝初瑜伽經中略出大樂金剛薩埵念誦儀
+  identifiers:
+    krp: KR6j0334
+    cbeta: T20n1120A
+    cbeta_old_id: T20n1120A
+    authorityid: CA0001638
+    json_key: T1120A
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1120A.xml
+    old_id: T20n1120A
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0334_000-T.yaml, hash: 'sha256:1494fc066e3c67726b370181be17d24eb90fa83d3f78b083c06dc726c60a2af3'}
+  - {seq: 1, filename: KR6j0334_001-T.yaml, hash: 'sha256:e4a8d6ebc6e8f778b2b74bafcb163dec9d98c85f894220b9673eebe780a080d6'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0334_000-T.markers.yaml, hash: 'sha256:fb0c7b2b5f3dd14090d121999255e966dbc7fa126732f3177c6e4e01f216c47e'}
+  - {seq: 1, role: markers, filename: assets/KR6j0334_001-T.markers.yaml, hash: 'sha256:db7fce2d6e67b7b739b88fa90b609dcfae630d068be95b49cc40d58044326cab'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0334_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 4727
+  label: '金剛頂勝初瑜伽經中略出大樂
+
+    金剛薩埵念誦儀'
+  type: juan
+  level: 1
+hash: sha256:5a859ced021e9a222587b13bff001a42a8e38e5c8517dfb7168a545d2a5f7cb0
