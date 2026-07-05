@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0334_000.yaml, hash: 'sha256:1494fc066e3c67726b370181be17d24eb90fa83d3f78b083c06dc726c60a2af3'}
-  - {seq: 1, filename: KR6j0334_001.yaml, hash: 'sha256:23535679566c083ad250220683be08ca59ea8c1cbb529542783dbf7fe6ebc7f2'}
+  - {seq: 1, filename: KR6j0334_001.yaml, hash: 'sha256:e4a8d6ebc6e8f778b2b74bafcb163dec9d98c85f894220b9673eebe780a080d6'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0334_001.markers.yaml, hash: 'sha256:7327dbb54d0cf4ff08ae973b75565500b2f80aa70cca958fced6649e2e6d9ec8'}
+  - {seq: 0, role: markers, filename: assets/KR6j0334_000.markers.yaml, hash: 'sha256:47d316641705670ca2446743b3687b5aaa010e28846eee3d293346a8aa6165de'}
+  - {seq: 1, role: markers, filename: assets/KR6j0334_001.markers.yaml, hash: 'sha256:246be896ec35c816232e64d6ba20d47de0d19bddad595def415dbd56c2e55fa5'}
 table_of_contents:
 - ref:
     seq: 1
@@ -38,7 +39,4 @@ table_of_contents:
     金剛薩埵念誦儀'
   type: juan
   level: 1
-hash: sha256:ab887a6a976dd0f1168c72451d851e129339cbba6e94a0a120f3b07c1a893199
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:f7c3ad60456bc4b50d115469704441016627351d23aea16820581e10b9308a7a
